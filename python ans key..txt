@@ -1,0 +1,38 @@
+Define casting?.
+Python casting, also known as type conversion, refers to the process of
+changing a variable's data type into another data type. It is essential for
+ensuring compatibility between different data types and enhancing the
+versatility of Python code. 
+for example:
+ # Explicit casting examples
+float_number = 10.5
+int_number = int(float_number) # Converts float to integer
+print(int_number) # Output: 10
+
+string_number = "123"
+int_number = int(string_number) # Converts string to integer
+print(int_number) # Output: 123
+
+int_number = 456
+string_number = str(int_number) # Converts integer to string
+print(string_number) # Output: "456"
+_______________________________________________________________________________
+define operator in python?.
+An operator in Python is a symbol or special character that performs
+operations on values and variables, known as operands. These operations can
+range from arithmetic calculations to logical comparisons. Python offers a
+variety of operators, categorized as follows.
+for example:
+(+,-,*,%)
+______________________________________________________________________________________
+define variable?.
+In Python, a variable is a named storage location in memory that holds a value
+Unlike some other programming languages, Python does not require explicit
+declaration of the variable's data type. The type is dynamically inferred based
+on the assigned value. 
+for example:
+*Variable names must start with a letter (a-z, A-Z) or an underscore (_).
+*The remaining characters can be letters, numbers (0-9), or underscores.
+*Variable names are case-sensitive (myVar, myvar, and MyVar are distinct).
+*Reserved keywords (e.g., if, for, while, def) cannot be used as variable names.
+_______________________________________________________________________________________
